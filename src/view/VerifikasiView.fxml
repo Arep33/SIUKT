@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14" styleClass="konten" stylesheets="@warna.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.VerifikasiController">
+    <children>
+        <Label styleClass="judul-halaman" text="Verifikasi Pembayaran" />
+
+        <HBox spacing="14" VBox.vgrow="ALWAYS">
+            <children>
+                <TableView fx:id="tabel" HBox.hgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colTanggal" prefWidth="130" text="Waktu" />
+                        <TableColumn fx:id="colPelanggan" prefWidth="150" text="Pelanggan" />
+                        <TableColumn fx:id="colProduk" prefWidth="220" text="Isi Pesanan" />
+                        <TableColumn fx:id="colTotal" prefWidth="120" text="Total" />
+                        <TableColumn fx:id="colBayar" prefWidth="110" text="Metode" />
+                    </columns>
+                    <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                    </columnResizePolicy>
+                </TableView>
+
+                <VBox prefWidth="320" spacing="10" styleClass="panel">
+                    <children>
+                        <Label style="-fx-font-size: 15px;" styleClass="judul-halaman" text="Rincian &amp; Aksi" />
+                        <Label fx:id="lblGrup" text="Belum ada pesanan dipilih." wrapText="true" />
+
+                        <TableView fx:id="tabelItem" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="colItemFoto" prefWidth="42" text="Foto" />
+                                <TableColumn fx:id="colItemProduk" prefWidth="150" text="Produk" />
+                                <TableColumn fx:id="colItemJumlah" prefWidth="60" text="Jumlah" />
+                                <TableColumn fx:id="colItemSubtotal" prefWidth="100" text="Subtotal" />
+                            </columns>
+                            <columnResizePolicy>
+                                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                            </columnResizePolicy>
+                        </TableView>
+
+                        <Button fx:id="btnBukti" maxWidth="Infinity" onAction="#lihatBukti" styleClass="tombol-kedua" text="Lihat Bukti Pembayaran" />
+
+                        <Separator />
+
+                        <Button fx:id="btnVerifikasi" maxWidth="Infinity" onAction="#verifikasi" styleClass="tombol-utama" text="Verifikasi (Terima)" />
+                        <Button fx:id="btnTolak" maxWidth="Infinity" onAction="#tolak" styleClass="tombol-bahaya" text="Tolak Pembayaran" />
+                        <Button maxWidth="Infinity" onAction="#muatUlang" styleClass="tombol-kedua" text="Muat Ulang" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </children>
+</VBox>

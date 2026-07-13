@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<pengguna-list>
+    <pengguna>
+        <idPengguna>40004129</idPengguna>
+        <username>pemilik</username>
+        <password>pemilik123</password>
+        <namaLengkap>Bu Rina</namaLengkap>
+        <peran>PEMILIK</peran>
+    </pengguna>
+    <pengguna>
+        <idPengguna>27668702</idPengguna>
+        <username>staf</username>
+        <password>staf123</password>
+        <namaLengkap>Andi</namaLengkap>
+        <peran>STAF</peran>
+    </pengguna>
+    <pengguna>
+        <idPengguna>28520936</idPengguna>
+        <username>pelanggan</username>
+        <password>pelanggan123</password>
+        <namaLengkap>Ibu Sari</namaLengkap>
+        <peran>PELANGGAN</peran>
+    </pengguna>
+    <pengguna>
+        <idPengguna>73739102</idPengguna>
+        <username>a</username>
+        <password>1234</password>
+        <namaLengkap>a</namaLengkap>
+        <peran>PELANGGAN</peran>
+    </pengguna>
+</pengguna-list>

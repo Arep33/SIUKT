@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14" styleClass="konten" stylesheets="@warna.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ProdukController">
+    <children>
+        <Label styleClass="judul-halaman" text="Kelola Produk" />
+
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <children>
+                <TextField fx:id="cariField" prefWidth="240" promptText="Cari nama atau kategori..." />
+                <Region HBox.hgrow="ALWAYS" />
+                <Button onAction="#rincianProduk" styleClass="tombol-kedua" text="Rincian" />
+                <Button onAction="#tambahProduk" styleClass="tombol-utama" text="Tambah" />
+                <Button onAction="#editProduk" styleClass="tombol-kedua" text="Edit" />
+                <Button onAction="#hapusProduk" styleClass="tombol-bahaya" text="Hapus" />
+            </children>
+        </HBox>
+
+        <TableView fx:id="tabel" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colFoto" prefWidth="46" text="Foto" />
+                <TableColumn fx:id="colId" prefWidth="45" text="ID" />
+                <TableColumn fx:id="colNama" prefWidth="170" text="Nama Produk" />
+                <TableColumn fx:id="colKategori" prefWidth="100" text="Kategori" />
+                <TableColumn fx:id="colStok" prefWidth="60" text="Stok" />
+                <TableColumn fx:id="colBahan" prefWidth="140" text="Bahan" />
+                <TableColumn fx:id="colEstimasi" prefWidth="180" text="Status Ketersediaan" />
+                <TableColumn fx:id="colHarga" prefWidth="110" text="Harga" />
+                <TableColumn fx:id="colStatus" prefWidth="100" text="Status" />
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+            </columnResizePolicy>
+        </TableView>
+    </children>
+</VBox>

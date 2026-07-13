@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" stylesheets="@warna.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+    <content>
+        <VBox spacing="18" styleClass="konten">
+            <children>
+                <VBox spacing="4">
+                    <children>
+                        <Label styleClass="judul-halaman" text="Dashboard" />
+                        <Label styleClass="sub-halaman" text="Ringkasan performa usaha kerajinan tangan Anda." />
+                    </children>
+                </VBox>
+
+                <HBox spacing="16" alignment="CENTER_LEFT">
+                    <children>
+                        <VBox styleClass="kartu" prefWidth="220" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="kartu-judul" text="TOTAL PRODUK" />
+                                <Label fx:id="kartuProduk" styleClass="kartu-angka" text="0" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="kartu" prefWidth="220" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="kartu-judul" text="PESANAN BERJALAN" />
+                                <Label fx:id="kartuPesananBerjalan" styleClass="kartu-angka" text="0" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="kartu" prefWidth="220" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="kartu-judul" text="BAHAN PERLU RESTOK" />
+                                <Label fx:id="kartuBahanMenipis" styleClass="kartu-angka" text="0" style="-fx-text-fill: #C62828;" />
+                            </children>
+                        </VBox>
+                        <!-- BARU: pakai styleClass "kartu-pendapatan" (gradient) agar angka
+                             pendapatan paling menonjol dari 3 kartu lain -->
+                        <VBox styleClass="kartu-pendapatan" prefWidth="220" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="kartu-judul" text="PENDAPATAN TERJUAL" />
+                                <Label fx:id="kartuPendapatan" styleClass="kartu-angka" text="Rp0" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+
+                <VBox styleClass="panel">
+                    <children>
+                        <Label styleClass="kartu-judul" text="STOK BAHAN BAKU  ·  hijau aman, kuning menipis, merah habis" />
+                        <BarChart fx:id="grafikStok" animated="false" prefHeight="300">
+                            <xAxis>
+                                <CategoryAxis label="Bahan Baku" />
+                            </xAxis>
+                            <yAxis>
+                                <NumberAxis label="Jumlah Tersisa" />
+                            </yAxis>
+                        </BarChart>
+                    </children>
+                </VBox>
+
+                <VBox styleClass="panel">
+                    <children>
+                        <Label styleClass="kartu-judul" text="STOK PRODUK JADI  ·  merah = habis" />
+                        <BarChart fx:id="grafikStokProduk" animated="false" prefHeight="300">
+                            <xAxis>
+                                <CategoryAxis label="Produk" />
+                            </xAxis>
+                            <yAxis>
+                                <NumberAxis label="Jumlah Stok" />
+                            </yAxis>
+                        </BarChart>
+                    </children>
+                </VBox>
+
+                <VBox styleClass="panel">
+                    <children>
+                        <Label styleClass="kartu-judul" text="PENJUALAN TAHUN INI  ·  produk selesai per bulan" />
+                        <LineChart fx:id="grafikPenjualan" animated="false" prefHeight="280">
+                            <xAxis>
+                                <CategoryAxis label="Bulan" />
+                            </xAxis>
+                            <yAxis>
+                                <NumberAxis label="Jumlah Terjual" />
+                            </yAxis>
+                        </LineChart>
+                    </children>
+                </VBox>
+
+                <HBox spacing="16">
+                    <children>
+                        <VBox styleClass="panel" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="kartu-judul" text="KEBERHASILAN PENJUALAN" />
+                                <PieChart fx:id="grafikPesanan" prefHeight="300" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="panel" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="kartu-judul" text="PRODUK TERLARIS TAHUN INI" />
+                                <BarChart fx:id="grafikTerlaris" animated="false" prefHeight="300">
+                                    <xAxis>
+                                        <NumberAxis label="Jumlah Terjual" />
+                                    </xAxis>
+                                    <yAxis>
+                                        <CategoryAxis label="Produk" />
+                                    </yAxis>
+                                </BarChart>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </content>
+</ScrollPane>

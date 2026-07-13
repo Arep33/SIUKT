@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<gudang>
+    <bahan>
+        <idBahan>28217693</idBahan>
+        <jenisBahan>Benang katun</jenisBahan>
+        <jumlahTersisa>50</jumlahTersisa>
+        <satuan>gulung</satuan>
+        <pathFoto>aset/bahan/1783645108350_Benang katun.jpg</pathFoto>
+    </bahan>
+    <bahan>
+        <idBahan>56386093</idBahan>
+        <jenisBahan>Benang wol</jenisBahan>
+        <jumlahTersisa>8</jumlahTersisa>
+        <satuan>gulung</satuan>
+        <pathFoto>aset/bahan/1783645119613_Benang wol.jpg</pathFoto>
+    </bahan>
+    <bahan>
+        <idBahan>93752633</idBahan>
+        <jenisBahan>Tali katun makrame</jenisBahan>
+        <jumlahTersisa>30</jumlahTersisa>
+        <satuan>meter</satuan>
+        <pathFoto>aset/bahan/1783645131252_Tali katun makrame.jpg</pathFoto>
+    </bahan>
+    <bahan>
+        <idBahan>69125984</idBahan>
+        <jenisBahan>Pandan kering</jenisBahan>
+        <jumlahTersisa>0</jumlahTersisa>
+        <satuan>ikat</satuan>
+        <pathFoto>aset/bahan/1783645140451_Pandan kering.jpg</pathFoto>
+    </bahan>
+    <bahan>
+        <idBahan>19233153</idBahan>
+        <jenisBahan>Kain linen</jenisBahan>
+        <jumlahTersisa>20</jumlahTersisa>
+        <satuan>meter</satuan>
+        <pathFoto>aset/bahan/1783645150513_Kain linen.jpg</pathFoto>
+    </bahan>
+    <bahan>
+        <idBahan>85055915</idBahan>
+        <jenisBahan>Benang bordir</jenisBahan>
+        <jumlahTersisa>6</jumlahTersisa>
+        <satuan>gulung</satuan>
+        <pathFoto>aset/bahan/1783645159127_Benang bordir.jpg</pathFoto>
+    </bahan>
+</gudang>

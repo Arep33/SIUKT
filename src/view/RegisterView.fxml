@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefWidth="380" spacing="12" stylesheets="@warna.css" styleClass="konten"
+    xmlns="http://javafx.com/javafx/11" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="controller.RegisterController">
+    <padding>
+        <Insets top="22" right="24" bottom="22" left="24" />
+    </padding>
+    <children>
+        <Label styleClass="judul-halaman" text="Daftar Akun Pelanggan" />
+        <Label text="Nama Lengkap" />
+        <TextField fx:id="tfNama" promptText="mis. Ibu Sari" />
+        <Label text="Username" />
+        <TextField fx:id="tfUsername" promptText="untuk login" />
+        <Label text="Password" />
+        <PasswordField fx:id="tfPassword" promptText="minimal 4 karakter" />
+        <HBox alignment="CENTER_RIGHT" spacing="10">
+            <children>
+                <Button onAction="#batal" styleClass="tombol-kedua" text="Batal" />
+                <Button onAction="#daftar" styleClass="tombol-utama" text="Daftar" />
+            </children>
+        </HBox>
+    </children>
+</VBox>

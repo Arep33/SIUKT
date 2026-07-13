@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14" prefWidth="440" stylesheets="@warna.css" styleClass="konten"
+    xmlns="http://javafx.com/javafx/11" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="controller.ProdukDetailController">
+    <padding>
+        <Insets top="20" right="24" bottom="20" left="24" />
+    </padding>
+    <children>
+        <Label styleClass="judul-halaman" text="Rincian Produk" />
+
+        <StackPane fx:id="kotakFoto" alignment="CENTER_LEFT" />
+
+        <GridPane hgap="10" vgap="10">
+            <columnConstraints>
+                <ColumnConstraints minWidth="140" />
+                <ColumnConstraints hgrow="ALWAYS" />
+            </columnConstraints>
+            <children>
+                <Label text="ID Produk" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <Label fx:id="lblId" text="-" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Nama Produk" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <Label fx:id="lblNama" text="-" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="Kategori" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <Label fx:id="lblKategori" text="-" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Ukuran" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <Label fx:id="lblUkuran" text="-" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <Label text="Harga" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <Label fx:id="lblHarga" text="-" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                <Label text="Stok" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                <Label fx:id="lblStok" text="-" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                <Label text="Bahan Baku" GridPane.columnIndex="0" GridPane.rowIndex="6" GridPane.valignment="TOP" />
+                <Label fx:id="lblBahan" text="-" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+                <Label text="Status Produksi" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+                <Label fx:id="lblStatusProduksi" text="-" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+
+                <Label text="Status Ketersediaan" GridPane.columnIndex="0" GridPane.rowIndex="8" />
+                <Label fx:id="lblEstimasi" text="-" wrapText="true" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+            </children>
+        </GridPane>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <children>
+                <Button onAction="#tutup" styleClass="tombol-utama" text="Tutup" />
+            </children>
+        </HBox>
+    </children>
+</VBox>
